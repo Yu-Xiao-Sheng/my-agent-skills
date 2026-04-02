@@ -25,16 +25,16 @@
 
 ```bash
 # 安装所有 skills（自动检测工具）
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/my-claude-skills/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Yu-Xiao-Sheng/my-agent-skills/main/install.sh | bash
 
 # 安装单个 skill
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/my-claude-skills/main/install.sh | bash -s -- skill-finder
+curl -fsSL https://raw.githubusercontent.com/Yu-Xiao-Sheng/my-agent-skills/main/install.sh | bash -s -- skill-finder
 
 # 指定目标工具
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/my-claude-skills/main/install.sh | bash -s -- --tool claude
+curl -fsSL https://raw.githubusercontent.com/Yu-Xiao-Sheng/my-agent-skills/main/install.sh | bash -s -- --tool claude
 
 # 查看可用 skills
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/my-claude-skills/main/install.sh | bash -s -- --list
+curl -fsSL https://raw.githubusercontent.com/Yu-Xiao-Sheng/my-agent-skills/main/install.sh | bash -s -- --list
 ```
 
 ### 手动安装
@@ -43,7 +43,7 @@ curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/my-claude-skills/main
 
 ```bash
 # 克隆仓库
-git clone https://github.com/YOUR_USERNAME/my-claude-skills.git
+git clone https://github.com/Yu-Xiao-Sheng/my-agent-skills.git
 
 # 安装所有 skills
 cp -r my-claude-skills/skill-*/ ~/.claude/skills/

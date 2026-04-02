@@ -12,7 +12,7 @@
 
 set -e
 
-REPO_URL="https://github.com/YOUR_USERNAME/my-claude-skills"
+REPO_URL="https://github.com/Yu-Xiao-Sheng/my-agent-skills"
 TEMP_DIR=$(mktemp -d)
 
 # Colors for output
